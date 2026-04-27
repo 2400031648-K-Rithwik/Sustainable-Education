@@ -1,0 +1,58 @@
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  margin-bottom: 2rem;
+  border-radius: 0;
+  border-left: none;
+  border-right: none;
+  border-top: none;
+}
+
+.navbar-container {
+  height: 4rem;
+}
+
+.brand-icon {
+  margin-right: 0.5rem;
+  width: 24px;
+  height: 24px;
+}
+
+.brand-text {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--color-text-main);
+  letter-spacing: -0.025em;
+}
+
+.navbar-links {
+  gap: 1.5rem;
+}
+
+.nav-link {
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: var(--color-text-muted);
+  transition: color var(--transition-fast);
+  padding: 0.5rem;
+}
+
+.nav-link:hover {
+  color: var(--color-text-main);
+}
+
+.nav-link.active {
+  color: var(--color-primary);
+  font-weight: 600;
+}
+
+.role-toggle {
+  text-transform: capitalize;
+}
+
+@media (max-width: 768px) {
+  .navbar-links {
+    display: none; /* In a full app, this would be a hamburger menu */
+  }
+}
